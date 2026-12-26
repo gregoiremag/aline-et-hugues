@@ -44,6 +44,7 @@ section{max-width:1080px;margin:auto;padding:clamp(40px,6vw,72px) 20px}
 section+section{border-top:1px solid var(--trait)}
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
 .photos:empty{display:none}
+#programme .duo{align-items:start}
 #nous{text-align:center;padding-top:40px}
 #nous p{margin-inline:auto;font:500 clamp(24px,3.6vw,30px)/1.4 "Cormorant Garamond",Georgia,serif;max-width:34ch}
 #nous .photos{margin-top:28px}
@@ -96,7 +97,12 @@ const SITE = {
   dateLimite: "Merci de nous répondre avant le 20 mars 2027, pour chacun des deux jours.",
 
   // Photos : ["fichier", "description"]. Une liste vide n'affiche rien.
-  photos: { nous: [], mairie: [], ferme: [], lieu: [] }
+  photos: {
+    nous: [["photos/nous-chat.jpg", "Aline et Hugues avec leur chat noir"], ["photos/nous-sourire.jpg", "Aline et Hugues, joue contre joue"]],
+    mairie: [],
+    ferme: [["photos/ferme.jpg", "La Ferme du Grand Chemin et sa cour"]],
+    lieu: []
+  }
 };
 /* ========================== */
 </script>
