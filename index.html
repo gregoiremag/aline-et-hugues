@@ -19,14 +19,14 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:48px}
-body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 Lato,Helvetica,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 Lato,Helvetica,Arial,sans-serif;overflow-x:clip;text-align:center}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
 h2{font-size:clamp(36px,6vw,50px);margin-bottom:20px}
 h3{font-size:30px}
-p{margin:0 0 14px;max-width:62ch}
+p{margin:0 auto 14px;max-width:62ch}
 a{color:inherit}
 img{display:block;width:100%;object-fit:cover;border-radius:6px}
-nav{position:sticky;top:0;z-index:2;background:var(--fond);border-bottom:1px solid var(--trait);display:flex;justify-content:safe center;gap:clamp(10px,3vw,36px);padding:0 12px;overflow-x:auto}
+nav{position:sticky;top:0;z-index:2;background:var(--fond);border-bottom:1px solid var(--trait);display:flex;justify-content:safe center;gap:clamp(8px,3vw,36px);padding:0 8px;scrollbar-width:none;overflow-x:auto}
 nav a{flex:none;font-size:clamp(14px,2vw,16px);line-height:48px;text-decoration:none}
 nav a:hover{text-decoration:underline;text-underline-offset:5px}
 :focus-visible{outline:3px solid var(--bouton);outline-offset:3px}
@@ -55,11 +55,12 @@ article .photos img{border-radius:8px 8px 0 0}
 article p{margin:0}
 .quand{font-size:20px;font-weight:700;margin:8px 0 2px}
 .doux{color:var(--texte2)}
-.bouton{display:block;min-height:48px;padding:11px 24px;background:var(--bouton);color:var(--bouton-texte);border:1px solid var(--bouton-bord);border-radius:6px;font:700 16px/1.5 Lato,Helvetica,Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.bouton{display:block;min-height:48px;padding:11px 24px;background:var(--bouton);color:var(--bouton-texte);border:1px solid var(--bouton-bord);border-radius:999px;font:400 16px/1.5 Lato,Helvetica,Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
 .bouton:hover{background:var(--texte)}
 .seul{display:inline-block;margin-top:10px}
 article .bouton{margin-top:14px}
 .secours{margin-top:26px}
+#copier{margin-inline:auto}
 .secours a,footer a{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--trait);text-align:center;padding:40px 20px}
 footer p{margin:6px auto 0}
