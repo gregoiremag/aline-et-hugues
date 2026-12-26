@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Aline & Hugues</title>
+<meta name="claude:search" content="Site de mariage d'Aline et Hugues, les 25 et 26 juin 2027 : faire-part en ligne avec compte à rebours, programme, plan d'accès, hébergements et réponse des invités par e-mail. Page bordeaux et rose poudré avec une ferme illustrée au crépuscule.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap">
+<style>
+/* ===== COULEURS ===== */
+:root{
+  --fond:#542B37; --texte:#F9F0E9; --texte2:#E3D2CB;
+  --bouton:#DDBFC0; --bouton-texte:#000; --bouton-bord:#c3a0a2;
+  --carte:#653643; --trait:#7d4a59;
+  color-scheme:dark;
+}
+/* ==================== */
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:48px}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 Lato,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,6vw,50px);margin-bottom:20px}
+h3{font-size:30px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+img{display:block;width:100%;object-fit:cover;border-radius:6px}
+nav{position:sticky;top:0;z-index:2;background:var(--fond);border-bottom:1px solid var(--trait);display:flex;justify-content:safe center;gap:clamp(10px,3vw,36px);padding:0 12px;overflow-x:auto}
+nav a{flex:none;font-size:clamp(14px,2vw,16px);line-height:48px;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--bouton);outline-offset:3px}
+header{text-align:center;padding-top:clamp(36px,6vw,64px)}
+header p{margin-inline:auto;padding-inline:16px}
+h1{font-size:clamp(50px,13vw,112px);font-style:italic;margin:6px 0 14px;padding-inline:12px}
+.intro{font-size:20px;margin-bottom:0}
+.date{font:500 clamp(27px,4.5vw,36px)/1.2 "Cormorant Garamond",Georgia,serif;margin-bottom:4px}
+.lieux{color:var(--texte2)}
+#compteur{margin-top:26px;margin-bottom:0}
+#compteur b{display:block;font:500 clamp(64px,11vw,92px)/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums}
+#compteur.phrase{font:italic 500 34px/1.2 "Cormorant Garamond",Georgia,serif}
+.scene{display:block;width:100%;height:clamp(220px,32vw,400px)}
+section{max-width:1080px;margin:auto;padding:clamp(40px,6vw,72px) 20px}
+section+section{border-top:1px solid var(--trait)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.photos:empty{display:none}
+#nous{text-align:center;padding-top:40px}
+#nous p{margin-inline:auto;font:500 clamp(24px,3.6vw,30px)/1.4 "Cormorant Garamond",Georgia,serif;max-width:34ch}
+#nous .photos{margin-top:28px}
+.photos img{aspect-ratio:4/3}
+article{background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:26px;display:flex;flex-direction:column}
+article .photos{margin:-26px -26px 22px}
+article .photos img{border-radius:8px 8px 0 0}
+article p{margin:0}
+.quand{font-size:20px;font-weight:700;margin:8px 0 2px}
+.doux{color:var(--texte2)}
+.bouton{display:block;min-height:48px;padding:11px 24px;background:var(--bouton);color:var(--bouton-texte);border:1px solid var(--bouton-bord);border-radius:6px;font:700 16px/1.5 Lato,Helvetica,Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.bouton:hover{background:var(--texte)}
+.seul{display:inline-block;margin-top:10px}
+article .bouton{margin-top:14px}
+.secours{margin-top:26px}
+.secours a,footer a{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--trait);text-align:center;padding:40px 20px}
+footer p{margin:6px auto 0}
+footer .noms{font:italic 500 36px/1.1 "Cormorant Garamond",Georgia,serif}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>
+/* ===== À MODIFIER ICI ===== */
+const SITE = {
+  prenoms: "Aline & Hugues",
+  dates: "25 & 26 juin 2027",
+  lieux: "Neuilly-sur-Seine · Val-d’Oise (95)",
+  debut: "2027-06-25",          // premier jour (année-mois-jour)
+  fin: "2027-06-26",            // dernier jour
+  presentation: "Après 10 ans d’amour il est grand temps de nous marier ! Vous êtes invités à cet évènement car vous comptez pour nous.",
+
+  mairieNom: "Mairie de Neuilly-sur-Seine",
+  mairieQuand: "Vendredi 25 juin 2027 à 14h",
+  mairieDetail: "Mariage civil",
+
+  fermeNom: "Ferme du Grand Chemin",
+  fermeQuand: "Samedi 26 juin 2027 à 16h",
+  fermeDetail: "Cérémonie, à Villers-en-Arthies",
+  fermeAdresse: "20 Rte de Vétheuil, 95510 Villers-en-Arthies",
+  fermeInfos: "Nous vous attendons le samedi 26 juin à 16h. Un parking est disponible sur place.",
+  carte: "https://www.google.com/maps/search/?api=1&query=Ferme+du+Grand+Chemin+20+Route+de+V%C3%A9theuil+95510+Villers-en-Arthies",
+
+  dormir: "Vous pouvez réserver un logement près de la ferme pour la nuit du 26 au 27 juin.",
+  airbnb: "https://www.airbnb.fr/s/Villers--en--Arthies--France/homes?checkin=2027-06-26&checkout=2027-06-27",
+
+  email: "hugues.perrier.hp@gmail.com",
+  formulaire: "",               // lien du Google Form ; vide = réponses par e-mail
+  dateLimite: "Merci de nous répondre avant le 20 mars 2027, pour chacun des deux jours.",
+
+  // Photos : ["fichier", "description"]. Une liste vide n'affiche rien.
+  photos: { nous: [], mairie: [], ferme: [], lieu: [] }
+};
+/* ========================== */
+</script>
+
+<nav aria-label="Menu">
+  <a href="#nous">Nous</a><a href="#programme">Programme</a><a href="#lieu">Le lieu</a><a href="#hebergements">Hébergements</a><a href="#reponse">Réponse</a>
+</nav>
+
+<header>
+  <p class="intro">Nous nous marions</p>
+  <h1 data-t="prenoms"></h1>
+  <p class="date" data-t="dates"></p>
+  <p class="lieux" data-t="lieux"></p>
+  <p id="compteur"></p>
+  <svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Une ferme éclairée au crépuscule, sous une guirlande de lumières">
+    <defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#542B37"/><stop offset="1" stop-color="#a86a74"/></linearGradient></defs>
+    <path fill="url(#ciel)" d="M0 0h1200v400H0z"/>
+    <circle cx="750" cy="66" r="30" fill="#F9F0E9"/>
+    <path fill="#8d5561" d="M0 270Q180 190 400 250T800 235T1200 215V400H0z"/>
+    <path fill="#74414f" d="M0 310Q260 240 560 300T1200 270V400H0z"/>
+    <g fill="#4a2430"><ellipse cx="378" cy="232" rx="30" ry="66"/><path d="M374 280h8v65h-8z"/><ellipse cx="338" cy="258" rx="22" ry="48"/><path d="M335 290h7v55h-7z"/><circle cx="848" cy="246" r="46"/><circle cx="886" cy="268" r="34"/><path d="M850 270h10v75h-10z"/></g>
+    <path fill="#DDBFC0" d="M430 250h230v95H430z"/><path fill="#c3a0a2" d="M660 250h130v95H660z"/>
+    <path fill="#653643" d="M414 254l36-62h210v62z"/><path fill="#653643" d="M480 170h22v40h-22z"/>
+    <path fill="#7d4a59" d="M640 254l84-78 82 78z"/><path fill="#c3a0a2" d="M660 254l64-59 63 59z"/>
+    <g fill="#fbe3b8"><path d="M455 276h26v32h-26zM505 276h26v32h-26zM610 276h26v32h-26z"/><path d="M700 345v-48a24 24 0 0 1 48 0v48z"/><circle cx="724" cy="232" r="9"/></g>
+    <path fill="#542B37" d="M556 345v-50a16 16 0 0 1 32 0v50z"/>
+    <path fill="#542B37" d="M0 350Q300 325 620 342T1200 335V400H0z"/>
+    <path fill="none" stroke="#F9F0E9" stroke-width="2" d="M300 90Q450 190 600 90Q750 190 900 90"/>
+    <path stroke="#4a2430" stroke-width="5" d="M300 86V345M900 86V342"/>
+    <g id="ampoules" fill="#fbe3b8"></g>
+  </svg>
+</header>
+
+<main>
+<section id="nous">
+  <h2>Nous deux</h2>
+  <p data-t="presentation"></p>
+  <div class="duo photos" data-p="nous"></div>
+</section>
+
+<section id="programme">
+  <h2>Programme</h2>
+  <div class="duo">
+    <article><div class="photos" data-p="mairie"></div><h3 data-t="mairieNom"></h3><p class="quand" data-t="mairieQuand"></p><p class="doux" data-t="mairieDetail"></p></article>
+    <article><div class="photos" data-p="ferme"></div><h3 data-t="fermeNom"></h3><p class="quand" data-t="fermeQuand"></p><p class="doux" data-t="fermeDetail"></p></article>
+  </div>
+</section>
+
+<section id="lieu">
+  <h2>Le lieu</h2>
+  <div class="duo">
+    <div><h3 data-t="fermeNom"></h3><p class="doux" data-t="fermeAdresse"></p><p data-t="fermeInfos"></p><a class="bouton seul" data-h="carte">Voir sur la carte</a></div>
+    <div class="photos" data-p="lieu"></div>
+  </div>
+</section>
+
+<section id="hebergements">
+  <h2>Où dormir</h2>
+  <p data-t="dormir"></p>
+  <a class="bouton seul" data-h="airbnb">Voir les logements Airbnb</a>
+</section>
+
+<section id="reponse">
+  <h2>Votre réponse</h2>
+  <p data-t="dateLimite"></p>
+  <a class="bouton seul" id="formulaire" target="_blank" rel="noopener" hidden>Répondre à l’invitation</a>
+  <div id="par-mail">
+  <p class="doux">Chaque bouton ouvre un e-mail déjà rédigé : complétez-le, puis envoyez-le.</p>
+  <div class="duo">
+    <article><h3>Mairie</h3><p class="doux" data-t="mairieQuand"></p><a class="bouton" data-r="mairie oui">Je serai présent(e)</a><a class="bouton" data-r="mairie non">Je ne pourrai pas venir</a></article>
+    <article><h3>Cérémonie</h3><p class="doux" data-t="fermeQuand"></p><a class="bouton" data-r="ferme oui">Je serai présent(e)</a><a class="bouton" data-r="ferme non">Je ne pourrai pas venir</a></article>
+  </div>
+  </div>
+  <p class="secours">Rien ne s’ouvre ? Écrivez-nous à <a class="mail"></a> avec votre nom, le nombre de personnes et vos allergies éventuelles.</p>
+  <button class="bouton" id="copier" type="button">Copier l’adresse e-mail</button>
+</section>
+</main>
+
+<footer><p class="noms" data-t="prenoms"></p><p data-t="dates"></p><p><a class="mail"></a></p></footer>
+
+<script>
+{
+const $$ = s => document.querySelectorAll(s);
+
+// Jours calendaires à Paris, quel que soit le fuseau de l'invité.
+function compteur(maintenant, debut, fin) {
+  const jour = new Intl.DateTimeFormat("en-CA", {timeZone:"Europe/Paris", year:"numeric", month:"2-digit", day:"2-digit"}).format(maintenant);
+  const n = Math.round((Date.parse(debut) - Date.parse(jour)) / 864e5);
+  if (n > 1) return n;
+  if (n === 1) return "Plus qu’un jour !";
+  return jour <= fin ? "C’est le grand jour !" : "Merci d’avoir partagé ce moment avec nous !";
+}
+function afficher() {
+  const c = compteur(new Date(), SITE.debut, SITE.fin), el = document.getElementById("compteur");
+  el.classList.toggle("phrase", typeof c === "string");
+  if (typeof c === "string") { el.textContent = c; return; }
+  const b = document.createElement("b"); b.textContent = c;
+  el.replaceChildren(b, "jours avant le grand jour");
+}
+
+$$("[data-t]").forEach(e => { e.textContent = SITE[e.dataset.t]; });
+$$("[data-h]").forEach(e => { e.href = SITE[e.dataset.h]; e.target = "_blank"; e.rel = "noopener"; });
+$$(".mail").forEach(e => { e.textContent = SITE.email; e.href = "mailto:" + SITE.email; });
+$$("[data-p]").forEach(e => SITE.photos[e.dataset.p].forEach(([src, alt]) => e.append(Object.assign(new Image(), {src, alt}))));
+
+$$("[data-r]").forEach(e => {
+  const [k, r] = e.dataset.r.split(" "), oui = r === "oui";
+  const choix = oui ? "Je serai présent(e)" : "Je ne pourrai pas venir";
+  const objet = `${k === "mairie" ? "Mairie" : "Cérémonie"} – ${choix}`;
+  const corps = [`Bonjour ${SITE.prenoms},`, "", `${choix} : ${SITE[k + "Nom"]}, ${SITE[k + "Quand"].toLowerCase()}.`, "",
+    "Nom et prénom : ", ...(oui ? ["Nombre de personnes : ", "Allergies : "] : [])].join("\r\n");
+  e.href = `mailto:${SITE.email}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`;
+});
+
+if (SITE.formulaire) {
+  const f = document.getElementById("formulaire");
+  f.href = SITE.formulaire; f.hidden = false;
+  document.getElementById("par-mail").hidden = true;
+}
+
+document.getElementById("copier").addEventListener("click", async e => {
+  const b = e.currentTarget;
+  try { await navigator.clipboard.writeText(SITE.email); b.textContent = "Adresse copiée"; }
+  catch { b.textContent = SITE.email; }
+});
+
+document.getElementById("ampoules").innerHTML = [300, 600].flatMap(x => [.12, .31, .5, .69, .88].map(t =>
+  `<circle cx="${x + 300 * t}" cy="${94 + 200 * t * (1 - t)}" r="6"/>`)).join("");
+
+afficher();
+setInterval(afficher, 60000);
+}
+</script>
+</body>
+</html>
