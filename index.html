@@ -64,6 +64,7 @@ article .bouton{margin-top:14px}
 .secours a,footer a{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--trait);text-align:center;padding:40px 20px}
 footer p{margin:6px auto 0}
+footer .credit{margin-top:22px;font-size:13px;color:var(--texte2)}
 footer .noms{font:italic 500 36px/1.1 "Cormorant Garamond",Georgia,serif}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -100,7 +101,7 @@ const SITE = {
   // Photos : ["fichier", "description"]. Une liste vide n'affiche rien.
   photos: {
     nous: [["photos/nous-chat.jpg", "Aline et Hugues avec leur chat noir"], ["photos/nous-sourire.jpg", "Aline et Hugues, joue contre joue"]],
-    mairie: [],
+    mairie: [["photos/mairie.jpg", "La façade de la mairie de Neuilly-sur-Seine"]],
     ferme: [["photos/ferme.jpg", "La Ferme du Grand Chemin et sa cour"]],
     lieu: []
   }
@@ -182,7 +183,7 @@ const SITE = {
 </section>
 </main>
 
-<footer><p class="noms" data-t="prenoms"></p><p data-t="dates"></p><p><a class="mail"></a></p></footer>
+<footer><p class="noms" data-t="prenoms"></p><p data-t="dates"></p><p><a class="mail"></a></p><p class="credit">Photo de la mairie : <a href="https://commons.wikimedia.org/wiki/File:Mairie_de_Neuilly-sur-Seine.JPG">Celette</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>, réduite</p></footer>
 
 <script>
 {
